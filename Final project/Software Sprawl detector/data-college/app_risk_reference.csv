@@ -1,0 +1,9 @@
+app_name,vendor_reputation,data_sensitivity,compliance_cert,handles_pii_or_confidential
+Chegg,High,High,None,Yes
+Course Hero,High,High,None,Yes
+ChatGPT Plus,High,High,None,Yes
+Quizlet,High,Medium,SOC2,No
+Discord,High,Medium,None,Yes
+Google Drive Personal,Medium,High,None,Yes
+Photomath Plus,Medium,Medium,None,No
+Grammarly Premium,High,Medium,SOC2,Yes

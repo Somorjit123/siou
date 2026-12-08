@@ -1,0 +1,11 @@
+app_name,vendor_reputation,data_sensitivity,compliance_cert,handles_pii_or_confidential
+Canva,High,Low,SOC2,No
+Notion,High,Medium,SOC2,Yes
+Trello,High,Medium,SOC2,No
+Grammarly Premium,High,Medium,SOC2,Yes
+ChatGPT Plus,High,High,None,Yes
+Google Sheets Personal,Medium,High,None,Yes
+CamScanner Pro,Low,High,None,Yes
+Figma,High,Medium,SOC2,No
+Dropbox Personal,Medium,Medium,None,Yes
+Quizlet Plus,High,Low,None,No

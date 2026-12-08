@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>CampusGuard — Login</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg: #F4F6FA;
+    --card: #FFFFFF;
+    --border: #E3E7EE;
+    --text-primary: #1B2430;
+    --text-muted: #6B7684;
+    --accent-blue: #1F3E8C;
+    --accent-blue-dark: #14285C;
+    --risk-high: #D64545;
+    --font-display: 'Playfair Display', serif;
+    --font-body: 'Inter', sans-serif;
+  }
+  *{ box-sizing: border-box; margin:0; padding:0; }
+  body{
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card{
+    width: 100%;
+    max-width: 400px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 36px 32px;
+    box-shadow: 0 12px 32px rgba(20,40,92,0.07);
+  }
+  .crest{
+    width: 56px; height: 56px; border-radius: 50%;
+    border: 2px solid var(--accent-blue);
+    display:flex; align-items:center; justify-content:center;
+    margin: 0 auto 14px;
+  }
+  .crest svg{ width: 30px; height: 30px; }
+  .brand-name{
+    font-family: var(--font-display); font-weight: 700; font-size: 20px;
+    color: var(--accent-blue); text-align:center; letter-spacing: 0.3px;
+  }
+  .brand-sub{
+    text-align:center; color: var(--text-muted); font-size: 11.5px;
+    margin-top: 4px; letter-spacing: 0.4px; text-transform: uppercase;
+  }
+  h1{
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 600;
+    margin: 28px 0 22px;
+    text-align: left;
+  }
+  label{
+    display:block; font-size: 13px;
+    color: var(--text-muted); margin-bottom: 6px; margin-top: 16px;
+  }
+  input{
+    width: 100%;
+    background: #FAFBFD;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 12px 14px;
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+  input:focus{ border-color: var(--accent-blue); }
+  .pw-row{ position: relative; }
+  .pw-toggle{
+    position:absolute; right:12px; top:50%; transform: translateY(-50%);
+    background:none; border:none; cursor:pointer; color: var(--text-muted); font-size: 12px;
+    width:auto; padding:0; margin:0;
+  }
+  .forgot-link{
+    display:block; text-align:right; margin-top: 10px;
+    font-size: 12.5px; color: var(--text-primary); text-decoration:none; cursor:pointer;
+  }
+  .forgot-link:hover{ color: var(--accent-blue); text-decoration: underline; }
+  button[type="submit"], .primary-btn{
+    width: 100%;
+    margin-top: 22px;
+    padding: 13px;
+    border-radius: 10px;
+    border: none;
+    background: #14181F;
+    color: #fff;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 14.5px;
+    cursor: pointer;
+    transition: opacity 0.15s;
+  }
+  .primary-btn.secondary{ background: var(--accent-blue); }
+  button:hover{ opacity: 0.9; }
+  button:disabled{ opacity: 0.55; cursor: default; }
+  .text-btn{
+    width: 100%; background: none; border: none; color: var(--text-muted);
+    font-size: 12.5px; margin-top: 12px; cursor: pointer; text-decoration: underline;
+  }
+  .error{
+    margin-top: 16px; padding: 10px 12px; border-radius: 8px;
+    background: rgba(214,69,69,0.08); border: 1px solid rgba(214,69,69,0.3);
+    color: var(--risk-high); font-size: 13px; display: none;
+  }
+  .success{
+    margin-top: 16px; padding: 10px 12px; border-radius: 8px;
+    background: rgba(63,150,120,0.08); border: 1px solid rgba(63,150,120,0.3);
+    color: #227A5A; font-size: 13px; display: none;
+  }
+  .powered-by{
+    display:flex; align-items:center; gap:10px; justify-content:center;
+    margin-top: 30px; color: var(--text-muted); font-size: 11px;
+  }
+  .powered-by .line{ flex:1; height:1px; background: var(--border); }
+  .powered-by-name{ text-align:center; font-size: 13px; font-weight: 600; margin-top: 6px; }
+  .tagline-box{
+    margin-top: 22px; background: var(--accent-blue-dark); color: #fff;
+    border-radius: 12px; padding: 16px 18px; font-size: 12.5px; line-height: 1.5;
+  }
+  .tagline-box .lead{ font-weight: 600; margin-bottom: 4px; }
+  .hidden{ display:none; }
+  .step-note{ color: var(--text-muted); font-size: 12.5px; margin-top: -8px; margin-bottom: 4px; }
+  .back-link{ display:inline-block; margin-top: 14px; font-size: 12.5px; color: var(--text-muted); cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<div class="card">
+  <div class="crest">
+    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 2L20 6V11C20 16 16.5 19.5 12 21C7.5 19.5 4 16 4 11V6L12 2Z" stroke="#1F3E8C" stroke-width="1.4" stroke-linejoin="round"/>
+      <path d="M9 11L11 13L15 9" stroke="#1F3E8C" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <div class="brand-name">CampusGuard</div>
+  <div class="brand-sub">Unauthorized App Detector</div>
+
+  <!-- ===================== LOGIN PANEL ===================== -->
+  <div id="login-panel">
+    <h1>Login to CampusGuard</h1>
+
+    <form id="login-form">
+      <label for="email">E-mail</label>
+      <input type="email" id="email" placeholder="Enter your Email" autocomplete="username" required />
+
+      <label for="password">Password</label>
+      <div class="pw-row">
+        <input type="password" id="password" placeholder="Enter your Password" autocomplete="current-password" required />
+        <button type="button" class="pw-toggle" id="toggle-pw">Show</button>
+      </div>
+
+      <a class="forgot-link" id="show-forgot">Forgot Password?</a>
+
+      <button type="submit" id="submit-btn">Log in</button>
+      <div class="error" id="login-error"></div>
+    </form>
+  </div>
+
+  <!-- ============== STEP 1: REQUEST RESET CODE ============== -->
+  <div id="forgot-panel" class="hidden">
+    <h1>Reset your password</h1>
+    <div class="step-note">Enter the admin email on file. We'll send a 6-digit code to it.</div>
+    <form id="forgot-form">
+      <label for="forgot-email">E-mail</label>
+      <input type="email" id="forgot-email" placeholder="Enter your Email" required />
+      <button type="submit" class="primary-btn secondary" id="forgot-submit-btn">Send reset code</button>
+      <div class="error" id="forgot-error"></div>
+      <div class="success" id="forgot-success"></div>
+    </form>
+    <a class="back-link" id="back-to-login-1">Back to login</a>
+  </div>
+
+  <!-- ============== STEP 2: ENTER CODE + NEW PASSWORD ============== -->
+  <div id="reset-panel" class="hidden">
+    <h1>Enter your code</h1>
+    <div class="step-note">Check the inbox for the email you entered. The code expires in 10 minutes.</div>
+    <form id="reset-form">
+      <label for="reset-code">6-digit code</label>
+      <input type="text" id="reset-code" maxlength="6" inputmode="numeric" placeholder="123456" required />
+
+      <label for="new-password">New password</label>
+      <input type="password" id="new-password" placeholder="Enter a new password" minlength="6" required />
+
+      <button type="submit" class="primary-btn secondary" id="reset-submit-btn">Reset password</button>
+      <div class="error" id="reset-error"></div>
+      <div class="success" id="reset-success"></div>
+    </form>
+    <a class="back-link" id="back-to-login-2">Back to login</a>
+  </div>
+
+  <div class="powered-by">
+    <div class="line"></div><span>Powered by</span><div class="line"></div>
+  </div>
+  <div class="powered-by-name">🧩 Student Security Initiative</div>
+  <div style="text-align:center; color: var(--text-muted); font-size:11px; margin-top:2px;">An academic project · MCA Final Year</div>
+
+  <div class="tagline-box">
+    <div class="lead">Built by our own. For our own.</div>
+    <div>Flags unauthorized apps, keeps campus data on approved tools.</div>
+  </div>
+</div>
+
+<script>
+const API_BASE = "http://localhost:8000";
+
+const panels = {
+  login: document.getElementById("login-panel"),
+  forgot: document.getElementById("forgot-panel"),
+  reset: document.getElementById("reset-panel"),
+};
+function showPanel(name){
+  Object.values(panels).forEach(p => p.classList.add("hidden"));
+  panels[name].classList.remove("hidden");
+}
+
+document.getElementById("toggle-pw").addEventListener("click", () => {
+  const pw = document.getElementById("password");
+  const btn = document.getElementById("toggle-pw");
+  const show = pw.type === "password";
+  pw.type = show ? "text" : "password";
+  btn.textContent = show ? "Hide" : "Show";
+});
+
+// ---------- Login ----------
+const form = document.getElementById("login-form");
+const errorBox = document.getElementById("login-error");
+const submitBtn = document.getElementById("submit-btn");
+
+(async function checkExistingSession(){
+  const token = sessionStorage.getItem("campusguard_token");
+  if (!token) return;
+  try{
+    const res = await fetch(API_BASE + "/api/verify-token", {
+      headers: { "Authorization": "Bearer " + token }
+    });
+    if (res.ok) window.location.href = "index.html";
+  } catch(err){ /* backend not reachable yet — stay on login page */ }
+})();
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  errorBox.style.display = "none";
+  submitBtn.disabled = true;
+  submitBtn.textContent = "Signing in…";
+
+  const email = document.getElementById("email").value.trim();
+  const password = document.getElementById("password").value;
+
+  try{
+    const res = await fetch(API_BASE + "/api/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email, password }),
+    });
+    const data = await res.json();
+
+    if (!res.ok){
+      errorBox.textContent = data.detail || "Login failed.";
+      errorBox.style.display = "block";
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Log in";
+      return;
+    }
+
+    sessionStorage.setItem("campusguard_token", data.token);
+    window.location.href = "index.html";
+  } catch(err){
+    errorBox.textContent = "Could not reach the backend at " + API_BASE + ". Make sure it's running.";
+    errorBox.style.display = "block";
+    submitBtn.disabled = false;
+    submitBtn.textContent = "Log in";
+  }
+});
+
+// ---------- Forgot password: step 1 (request code) ----------
+document.getElementById("show-forgot").addEventListener("click", (e) => {
+  e.preventDefault();
+  document.getElementById("forgot-email").value = document.getElementById("email").value;
+  showPanel("forgot");
+});
+document.getElementById("back-to-login-1").addEventListener("click", () => showPanel("login"));
+document.getElementById("back-to-login-2").addEventListener("click", () => showPanel("login"));
+
+const forgotForm = document.getElementById("forgot-form");
+const forgotErr = document.getElementById("forgot-error");
+const forgotSuccess = document.getElementById("forgot-success");
+const forgotBtn = document.getElementById("forgot-submit-btn");
+
+forgotForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  forgotErr.style.display = "none";
+  forgotSuccess.style.display = "none";
+  forgotBtn.disabled = true;
+  forgotBtn.textContent = "Sending…";
+
+  const email = document.getElementById("forgot-email").value.trim();
+
+  try{
+    const res = await fetch(API_BASE + "/api/forgot-password", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email }),
+    });
+    const data = await res.json();
+    forgotBtn.disabled = false;
+    forgotBtn.textContent = "Send reset code";
+
+    if (!res.ok){
+      forgotErr.textContent = data.detail || "Could not send reset code. Has data/email_config.json been set up?";
+      forgotErr.style.display = "block";
+      return;
+    }
+
+    forgotSuccess.textContent = data.message;
+    forgotSuccess.style.display = "block";
+    document.getElementById("reset-email-hidden") // no-op placeholder
+    setTimeout(() => {
+      document.getElementById("reset-code").focus();
+      showPanel("reset");
+      resetPanelEmail = email;
+    }, 900);
+  } catch(err){
+    forgotBtn.disabled = false;
+    forgotBtn.textContent = "Send reset code";
+    forgotErr.textContent = "Could not reach the backend at " + API_BASE + ".";
+    forgotErr.style.display = "block";
+  }
+});
+
+// ---------- Forgot password: step 2 (verify code + set new password) ----------
+let resetPanelEmail = "";
+const resetForm = document.getElementById("reset-form");
+const resetErr = document.getElementById("reset-error");
+const resetSuccess = document.getElementById("reset-success");
+const resetBtn = document.getElementById("reset-submit-btn");
+
+resetForm.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  resetErr.style.display = "none";
+  resetSuccess.style.display = "none";
+  resetBtn.disabled = true;
+  resetBtn.textContent = "Resetting…";
+
+  const code = document.getElementById("reset-code").value.trim();
+  const new_password = document.getElementById("new-password").value;
+
+  try{
+    const res = await fetch(API_BASE + "/api/reset-password", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ email: resetPanelEmail, code, new_password }),
+    });
+    const data = await res.json();
+    resetBtn.disabled = false;
+    resetBtn.textContent = "Reset password";
+
+    if (!res.ok){
+      resetErr.textContent = data.detail || "Could not reset password.";
+      resetErr.style.display = "block";
+      return;
+    }
+
+    resetSuccess.textContent = "Password updated. You can log in now.";
+    resetSuccess.style.display = "block";
+    setTimeout(() => showPanel("login"), 1200);
+  } catch(err){
+    resetBtn.disabled = false;
+    resetBtn.textContent = "Reset password";
+    resetErr.textContent = "Could not reach the backend at " + API_BASE + ".";
+    resetErr.style.display = "block";
+  }
+});
+</script>
+
+</body>
+</html>

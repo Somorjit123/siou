@@ -1,0 +1,11 @@
+{
+  "_instructions": "Copy this file to data/alert_config.json and fill in what you want to use. Leave a field's parent key out entirely to skip that channel. This file is NOT meant to be committed to git or included in your submission zip since it can contain a password.",
+
+  "slack_webhook_url": "https://hooks.slack.com/services/XXX/YYY/ZZZ",
+
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "your-test-account@gmail.com",
+  "smtp_password": "your-16-character-gmail-app-password",
+  "alert_recipient": "it-admin@example.com"
+}

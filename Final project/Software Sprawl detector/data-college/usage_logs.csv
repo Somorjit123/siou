@@ -1,0 +1,16 @@
+log_id,employee_name,employee_email,department,app_name,detected_via,timestamp,monthly_cost_usd
+1,Aditi Sharma,aditi.sharma@sit.edu.in,CSE,Chegg,browser_extension,2026-03-01 20:15:00,14.95
+2,Rohan Verma,rohan.verma@sit.edu.in,ECE,Course Hero,browser_extension,2026-03-02 21:00:00,9.95
+3,Sneha Patil,sneha.patil@sit.edu.in,CSE,ChatGPT Plus,email_signup,2026-03-03 10:30:00,20.00
+4,Karan Joshi,karan.joshi@sit.edu.in,Mechanical,Quizlet,browser_extension,2026-03-04 18:00:00,7.99
+5,Priya Nair,priya.nair@sit.edu.in,CSE,Google Classroom,sso_login,2026-03-04 09:00:00,0.00
+6,Arjun Reddy,arjun.reddy@sit.edu.in,ECE,Discord,browser_extension,2026-03-05 22:10:00,0.00
+7,Meera Iyer,meera.iyer@sit.edu.in,MBA,Google Drive Personal,network_proxy,2026-03-06 14:20:00,0.00
+8,Vikram Singh,vikram.singh@sit.edu.in,CSE,Chegg,browser_extension,2026-03-07 19:45:00,14.95
+9,Anjali Desai,anjali.desai@sit.edu.in,Mechanical,Moodle LMS,sso_login,2026-03-07 08:30:00,0.00
+10,Rahul Kumar,rahul.kumar@sit.edu.in,ECE,Photomath Plus,browser_extension,2026-03-08 17:00:00,9.99
+11,Divya Menon,divya.menon@sit.edu.in,CSE,Course Hero,browser_extension,2026-03-09 21:30:00,9.95
+12,Siddharth Rao,siddharth.rao@sit.edu.in,MBA,Zoom for Education,sso_login,2026-03-09 10:00:00,0.00
+13,Neha Kapoor,neha.kapoor@sit.edu.in,CSE,ChatGPT Plus,email_signup,2026-03-10 11:15:00,20.00
+14,Aman Gupta,aman.gupta@sit.edu.in,ECE,Grammarly Premium,browser_extension,2026-03-11 16:00:00,12.00
+15,Ishita Bose,ishita.bose@sit.edu.in,Mechanical,Google Drive Personal,network_proxy,2026-03-12 13:40:00,0.00

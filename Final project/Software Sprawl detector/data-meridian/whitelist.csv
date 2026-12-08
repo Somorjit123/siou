@@ -1,0 +1,10 @@
+app_name,category,vendor,approved_for_department,approved_date
+Epic EHR,Electronic Health Records,Epic Systems,All Clinical,2018-03-01
+Microsoft 365,Productivity,Microsoft,All,2020-06-15
+Zoom for Healthcare,Video Conferencing,Zoom Video Communications,All Clinical,2021-04-01
+Slack,Communication,Salesforce Inc,Admin,2022-01-10
+Workday,HR Management,Workday Inc,HR,2019-05-10
+NetSuite,ERP/Finance,Oracle,Finance,2019-08-01
+DocuSign,E-Signature,DocuSign Inc,Admin,2021-02-01
+Box for Healthcare,Cloud Storage,Box Inc,All Clinical,2020-09-01
+Salesforce Health Cloud,CRM,Salesforce Inc,Patient Relations,2021-07-01

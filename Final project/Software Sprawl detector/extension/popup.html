@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8" />
+<style>
+  body{
+    width: 280px;
+    font-family: 'Segoe UI', sans-serif;
+    background: #F4F6FA;
+    color: #1B2430;
+    padding: 16px;
+  }
+  h1{ font-size: 15px; margin-bottom: 4px; color: #1F3E8C; }
+  p{ font-size: 11px; color: #6B7684; margin-bottom: 14px; line-height: 1.4; }
+  label{ font-size: 11px; color: #6B7684; display: block; margin-bottom: 6px; }
+  select{
+    width: 100%;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #E3E7EE;
+    background: #fff;
+    color: #1B2430;
+    font-size: 13px;
+    margin-bottom: 10px;
+  }
+  button{
+    width: 100%;
+    padding: 9px;
+    border-radius: 6px;
+    border: none;
+    background: #1F3E8C;
+    color: white;
+    font-weight: 600;
+    font-size: 13px;
+    cursor: pointer;
+  }
+  #status{ margin-top: 10px; font-size: 11px; color: #227A5A; }
+  #current{ margin-top: 10px; font-size: 11px; color: #6B7684; }
+</style>
+</head>
+<body>
+  <h1>CampusGuard Detector</h1>
+  <p>Pick your name below. Once set, visiting an unapproved app on this browser is reported under your student email — nothing needs to be typed.</p>
+
+  <label for="student-select">I am:</label>
+  <select id="student-select">
+    <option value="">— Select your name —</option>
+  </select>
+
+  <button id="save">Set profile</button>
+  <div id="status"></div>
+  <div id="current"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

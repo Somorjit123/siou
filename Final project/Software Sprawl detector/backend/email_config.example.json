@@ -1,0 +1,9 @@
+{
+  "_instructions": "Copy this file to data/email_config.json (same folder as usage_logs.csv) and fill in a REAL mailbox you control. For Gmail: turn on 2-Step Verification, then create a 16-character 'App Password' at https://myaccount.google.com/apppasswords and use that as smtp_password (NOT your normal Gmail password). This file contains a secret — do not commit it or hand it in inside your submission zip.",
+
+  "smtp_host": "smtp.gmail.com",
+  "smtp_port": 587,
+  "smtp_user": "25mcaa64@kristujayanti.com",
+  "smtp_password": "$1A2n3t4",
+  "from_address": "25mcaa64@kristujayanti.com"
+}

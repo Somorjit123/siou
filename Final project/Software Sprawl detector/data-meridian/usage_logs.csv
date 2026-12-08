@@ -1,0 +1,21 @@
+log_id,employee_name,employee_email,department,app_name,detected_via,timestamp,monthly_cost_usd
+1,Dr. Anjali Rao,anjali.rao@meridianhealth.com,Cardiology,WhatsApp Business,browser_extension,2026-02-01 09:00:00,0.00
+2,Nurse Ravi Kumar,ravi.kumar@meridianhealth.com,Emergency,Dropbox Personal,network_proxy,2026-02-02 10:15:00,11.99
+3,Dr. Sneha Iyer,sneha.iyer@meridianhealth.com,Radiology,ChatGPT Plus,email_signup,2026-02-03 11:30:00,20.00
+4,Meena Pillai,meena.pillai@meridianhealth.com,HR,Calendly,sso_login,2026-02-04 08:45:00,10.00
+5,Dr. Arvind Nair,arvind.nair@meridianhealth.com,Cardiology,Epic EHR,sso_login,2026-02-04 09:00:00,0.00
+6,Suresh Menon,suresh.menon@meridianhealth.com,Finance,Google Sheets Personal,network_proxy,2026-02-05 13:00:00,0.00
+7,Dr. Kavita Joshi,kavita.joshi@meridianhealth.com,Pediatrics,Doximity,email_signup,2026-02-06 14:10:00,0.00
+8,Ramesh Iyer,ramesh.iyer@meridianhealth.com,Admin,Slack,sso_login,2026-02-06 15:00:00,0.00
+9,Dr. Farah Sheikh,farah.sheikh@meridianhealth.com,Emergency,WhatsApp Business,browser_extension,2026-02-07 09:20:00,0.00
+10,Nurse Priya Das,priya.das@meridianhealth.com,ICU,Dropbox Personal,network_proxy,2026-02-08 10:00:00,11.99
+11,Dr. Rohan Kapoor,rohan.kapoor@meridianhealth.com,Radiology,ChatGPT Plus,email_signup,2026-02-09 11:15:00,20.00
+12,Divya Nambiar,divya.nambiar@meridianhealth.com,Patient Relations,Salesforce Health Cloud,sso_login,2026-02-09 12:00:00,0.00
+13,Nurse Ajay Pillai,ajay.pillai@meridianhealth.com,ICU,Trello,expense_report,2026-02-10 08:30:00,5.00
+14,Dr. Meera Nair,meera.nair@meridianhealth.com,Pediatrics,Zoom for Healthcare,sso_login,2026-02-10 09:00:00,0.00
+15,Karthik Rajan,karthik.rajan@meridianhealth.com,Finance,QuickBooks,expense_report,2026-02-11 12:30:00,20.00
+16,Dr. Sana Malik,sana.malik@meridianhealth.com,Cardiology,WhatsApp Business,browser_extension,2026-02-11 13:45:00,0.00
+17,Nurse Deepak Rao,deepak.rao@meridianhealth.com,Emergency,Dropbox Personal,network_proxy,2026-02-12 14:00:00,11.99
+18,Dr. Nikhil Verma,nikhil.verma@meridianhealth.com,Radiology,Box for Healthcare,sso_login,2026-02-12 15:00:00,0.00
+19,Anita Menon,anita.menon@meridianhealth.com,HR,Calendly,sso_login,2026-02-13 09:30:00,10.00
+20,Dr. Pooja Shetty,pooja.shetty@meridianhealth.com,ICU,ChatGPT Plus,email_signup,2026-02-13 10:45:00,20.00

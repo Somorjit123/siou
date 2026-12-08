@@ -1,0 +1,9 @@
+app_name,vendor_reputation,data_sensitivity,compliance_cert,handles_pii_or_confidential
+WhatsApp Business,High,High,None,Yes
+Dropbox Personal,High,High,None,Yes
+ChatGPT Plus,High,High,None,Yes
+Calendly,High,Medium,SOC2,Yes
+Doximity,High,Medium,SOC2,No
+Trello,High,Medium,SOC2,No
+QuickBooks,High,High,SOC2,Yes
+Google Sheets Personal,Medium,High,None,Yes
